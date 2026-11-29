@@ -1,0 +1,58 @@
+/* ==========================================================================
+   tokens.css — design tokens (colours, type, spacing, radii, shadows)
+   Light is the default; dark follows the visitor's system setting.
+   ========================================================================== */
+:root {
+  /* Surfaces & lines */
+  --bg: #f5f4f0;
+  --surface: #ffffff;
+  --line: #e3e1da;
+  /* Text tiers: 1 = headings/primary, 2 = body/secondary, 3 = non-essential hints */
+  --text-1: #1a1a17;
+  --text-2: #66655e;
+  --text-3: #8a8982;
+  /* Primary action colour (buttons, key prices). Follows the text colour. */
+  --accent: var(--text-1);
+  --on-accent: var(--bg);
+  /* Always-dark sections (hero, quote, events, gallery, footer) */
+  --dark: #1a1a17;
+  --darker: #121210;
+  --on-dark-1: #f5f4f0;
+  --on-dark-2: #a9a79e;
+  --on-dark-3: #6c6b64;
+  --dark-line: rgba(255, 255, 255, .12);
+  /* Brand accents */
+  --red: #c0392b;
+  --red-bright: #e0472f;
+  --orange: #f28a1e;
+  --gold: #fbbf24;
+  /* Depth */
+  --shadow: 0 24px 60px rgba(0, 0, 0, .12);
+  /* Radii: 24 containers, 16 nested, 8 small controls */
+  --r-lg: 24px;
+  --r-md: 16px;
+  --r-sm: 8px;
+  /* Type */
+  --font: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-mono: "DM Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-jp: "Noto Sans JP", "Hiragino Sans", sans-serif;
+  /* Layout */
+  --header-h: 72px;
+  --wrap: 1400px;
+  --gutter: 24px;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+}
+@media (min-width: 900px) { :root { --gutter: 64px; } }
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121210;
+    --surface: #1c1c19;
+    --line: #2b2b27;
+    --text-1: #f5f4f0;
+    --text-2: #a9a79e;
+    --text-3: #6c6b64;
+    --shadow: 0 24px 60px rgba(0, 0, 0, .5);
+  }
+  .logo img { filter: invert(1); }
+}
