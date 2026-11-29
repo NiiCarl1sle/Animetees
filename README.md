@@ -17,13 +17,13 @@ Fonts (Inter, Playfair Display, DM Mono, Noto Sans JP) load from Google Fonts. O
 
 | File | What it is |
 |---|---|
-| `index.html` | Home: hero, ticket notice, stats, About preview, 2 drops + Drop 03, 2 looks, upcoming event, past-event strip |
+| `index.html` | Home: hero, ticket notice, stats, About preview, 2 drops + Drop 03, 2 looks, “To be continued” card (links to Drop 03 waitlist), past-event strip |
 | `shop.html` | Drops, Drop 03 “coming soon”, collections, shipping info |
 | `collection.html?c=<id>` | A drop or collection with sizes and Add to bag. ids: `team7`, `sage`, `willoffire`, `aot`, `jjk`, `ds`, `dbz`, `op` |
 | `lookbook.html` | All looks, tap for a larger view |
-| `events.html` | Upcoming event (with countdown) first, then **Past events** |
-| `event.html` | Akuyaku no Yoru: tickets, about, Shadow Monarch Competition, checkout form (`#checkout`) |
-| `our-story.html` | About us, community sign-up (`#join`), past-event galleries (`#past-arena`, `#past-nightout`) |
+| `events.html` | “To be continued” card, then **Past events** |
+| `event.html` | Akuyaku no Yoru recap page (event ended; tickets and checkout removed) |
+| `our-story.html` | About us, community sign-up (`#join`), past-event galleries (`#past-villains`, `#past-arena`, `#past-nightout`) |
 | `404.html` | Not-found page |
 
 Every inner page has a **Back to home** link, and the header has a **Home** tab.

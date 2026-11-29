@@ -29,6 +29,9 @@ AT.data = {
     { img: 'look-finals.webp', label: 'Team 7 — Finals' }
   ],
   past: [
+    { id: 'villains', name: 'Akuyaku no Yoru', sub: 'Night of Villains · 28 November 2026',
+      desc: 'Our biggest night yet. Villains, cosplay, games and the Shadow Monarch Competition, all in one place at Gyandu Place.',
+      photos: [{ img: 'akuyaku-poster.webp', label: 'Event poster' }] },
     { id: 'arena', name: 'Anime Arena — In The Streets', sub: 'Our first major event',
       desc: 'Relive the energy of our first major event. From the drops to the performances, capture the moments that brought our community together.',
       photos: [{ img: 'event-booth.webp', label: 'Photo opportunities' }] },

@@ -199,3 +199,14 @@
 .subtotal b { font: 400 28px var(--font-display); color: var(--text-1); }
 .ship-note { margin: 16px 0 24px; font-size: 13px; color: var(--text-2); }
 .lightbox-img { height: min(60vh, 520px); margin: 24px; border-radius: var(--r-md); background: #1a1a17 center / contain no-repeat; }
+
+/* To be continued card (between events) */
+.tbc { margin-top: 32px; padding: 48px 32px; border: 1px solid var(--red); border-radius: var(--r-lg); background: var(--dark); color: var(--on-dark-1); box-shadow: 0 24px 60px rgba(192, 57, 43, .2); }
+.tbc h2 { margin: 24px 0 8px; font-size: clamp(36px, 6vw, 56px); }
+.tbc p { max-width: 48ch; margin-bottom: 24px; color: var(--on-dark-2); }
+.tbc-link { display: inline-block; padding-bottom: 4px; border-bottom: 1px solid currentColor; color: var(--on-dark-1); font: 500 13px var(--font); letter-spacing: .2em; text-transform: uppercase; text-decoration: none; }
+.tbc-bar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 16px; min-height: 56px; margin-top: 32px; padding: 16px 24px; border-radius: var(--r-sm); background: var(--orange); color: #141413; text-decoration: none; transition: transform 120ms var(--ease), filter 200ms var(--ease); }
+.tbc-bar:hover { filter: brightness(1.06); }
+.tbc-bar:active { transform: scale(.98); }
+.tbc-bar-main { font: 500 15px var(--font); }
+.tbc-bar-go { display: inline-flex; align-items: center; gap: 8px; font: 500 12px var(--font); letter-spacing: .24em; text-transform: uppercase; }
